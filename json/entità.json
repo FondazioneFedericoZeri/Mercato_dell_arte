@@ -96,6 +96,7 @@
         "Foto gallery": [
             "AC_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "AC_1": {
                 "ID": "AC_1",
@@ -208,6 +209,7 @@
         "Foto gallery": [
             "AL_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "AL_1": {
                 "ID": "AL_1",
@@ -297,6 +299,7 @@
         "Eventi": {},
         "Foto preview": "AN_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "AN_1": {
                 "ID": "AN_1",
@@ -457,6 +460,7 @@
             "AN-EF_img1",
             "AN-EF_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "AN-EF_1": {
                 "ID": "AN-EF_1",
@@ -722,6 +726,7 @@
         "Foto gallery": [
             "AP_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "AP_1": {
                 "ID": "AP_1",
@@ -949,6 +954,7 @@
         "Eventi": {},
         "Foto preview": "AS_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "AS_1": {
                 "ID": "AS_1",
@@ -1056,6 +1062,7 @@
         "Foto gallery": [
             "BA_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "BA_I_1": {
                 "ID": "BA_I_1",
@@ -1498,6 +1505,7 @@
             "BA_II_img2",
             "BA_II_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "BA_II_1": {
                 "ID": "BA_II_1",
@@ -1793,6 +1801,7 @@
             "BA_III_img1",
             "BA_III_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "BA_III_1": {
                 "ID": "BA_III_1",
@@ -2068,6 +2077,7 @@
             "BA_IV_img1",
             "BA_IV_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "BA_IV_1": {
                 "ID": "BA_IV_1",
@@ -2429,7 +2439,7 @@
                 "Città, editore o rivista": "Firenze",
                 "Pagine": "",
                 "Tipologia": "fonte archivistica",
-                "Istituto": "Museo e Gallerie Mozzo Bardini",
+                "Istituto": "Museo e Gallerie Mozzi Bardini",
                 "Fondo": "Archivio Bardini",
                 "Segnatura": "Corrispondenza (Dino Barozzi)"
             },
@@ -2553,6 +2563,7 @@
             "BA_V_img2",
             "BA_V_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "BA_V_1": {
                 "ID": "BA_V_1",
@@ -2678,11 +2689,11 @@
                         "Apertura": "1930 ca.",
                         "Chiusura": "1942 ca.",
                         "Nome attività": "Dino Barozzi",
-                        "Latitudine": "45.447192149490455",
-                        "Longitudine": "12.319772756355631",
+                        "Latitudine": "45.43250646336523",
+                        "Longitudine": "12.32887199897414",
                         "geo": {
-                            "lat": 45.447192149490455,
-                            "lon": 12.319772756355631
+                            "lat": 45.43250646336523,
+                            "lon": 12.32887199897414
                         }
                     },
                     "IT_146": {
@@ -2993,11 +3004,11 @@
                 "Apertura": "1930 ca.",
                 "Chiusura": "1942 ca.",
                 "Nome attività": "Dino Barozzi",
-                "Latitudine": "45.447192149490455",
-                "Longitudine": "12.319772756355631",
+                "Latitudine": "45.43250646336523",
+                "Longitudine": "12.32887199897414",
                 "geo": {
-                    "lat": 45.447192149490455,
-                    "lon": 12.319772756355631
+                    "lat": 45.43250646336523,
+                    "lon": 12.32887199897414
                 }
             },
             "IT_146": {
@@ -3172,6 +3183,7 @@
             "BE_I_img3",
             "BE_I_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "BE_I_1": {
                 "ID": "BE_I_1",
@@ -3534,6 +3546,7 @@
         "Foto gallery": [
             "BE_II_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "BE_II_1": {
                 "ID": "BE_II_1",
@@ -3809,6 +3822,7 @@
         "Foto gallery": [
             "BO_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "BO_1": {
                 "ID": "BO_1",
@@ -3974,6 +3988,7 @@
         "Foto gallery": [
             "BR_III_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "BR_III_1": {
                 "ID": "BR_III_1",
@@ -4148,6 +4163,7 @@
         "Foto gallery": [
             "BR_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "BR_I_1": {
                 "ID": "BR_I_1",
@@ -4301,6 +4317,7 @@
         "Eventi": {},
         "Foto preview": "BR_II_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "BR_II_1": {
                 "ID": "BR_II_1",
@@ -4556,6 +4573,7 @@
             "CA_I_img1",
             "CA_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "CA_I_1": {
                 "ID": "CA_I_1",
@@ -5069,6 +5087,7 @@
         "Foto gallery": [
             "CA_II_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CA_II_1": {
                 "ID": "CA_II_1",
@@ -5366,6 +5385,7 @@
         "Foto gallery": [
             "CA_III_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CA_III_1": {
                 "ID": "CA_III_1",
@@ -5746,7 +5766,7 @@
                 "Città, editore o rivista": "Firenze",
                 "Pagine": "",
                 "Tipologia": "fonte archivistica",
-                "Istituto": "Museo e Gallerie Mozzo Bardini",
+                "Istituto": "Museo e Gallerie Mozzi Bardini",
                 "Fondo": "Archivio Bardini",
                 "Segnatura": "Corrispondenza (Michelangelo Guggenheim)"
             },
@@ -5817,6 +5837,7 @@
             "CA_IV_img2",
             "CA_IV_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "CA_IV_1": {
                 "ID": "CA_IV_1",
@@ -6087,6 +6108,7 @@
         "Foto gallery": [
             "CA_V_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CA_V_1": {
                 "ID": "CA_V_1",
@@ -6299,6 +6321,7 @@
             "CE_img2",
             "CE_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "CE_1": {
                 "ID": "CE_1",
@@ -6472,6 +6495,7 @@
         "Foto gallery": [
             "CI_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CI_1": {
                 "ID": "CI_1",
@@ -6894,6 +6918,7 @@
             "CO_I_img2",
             "CO_I_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "CO_I_1": {
                 "ID": "CO_I_1",
@@ -7086,6 +7111,7 @@
         "Foto gallery": [
             "CO_II_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CO_II_1": {
                 "ID": "CO_II_1",
@@ -7252,6 +7278,7 @@
         "Foto gallery": [
             "CO_III_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CO_III_1": {
                 "ID": "CO_III_1",
@@ -7768,6 +7795,7 @@
         "Foto gallery": [
             "CO_IV_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CO_IV_1": {
                 "ID": "CO_IV_1",
@@ -8500,6 +8528,7 @@
         "Foto gallery": [
             "CO_V_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "CO_V_1": {
                 "ID": "CO_V_1",
@@ -8687,6 +8716,7 @@
             "CR_img1",
             "CR_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "CR_1": {
                 "ID": "CR_1",
@@ -8875,6 +8905,7 @@
             "DA_img1",
             "DA_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "DA_1": {
                 "ID": "DA_1",
@@ -9160,6 +9191,7 @@
         },
         "Foto preview": "DE_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "DE_1": {
                 "ID": "DE_1",
@@ -9316,6 +9348,7 @@
             "DI_img1",
             "DI_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "DI_1": {
                 "ID": "DI_1",
@@ -9668,6 +9701,7 @@
             "DI_I_img1",
             "DI_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "DI_I_1": {
                 "ID": "DI_I_1",
@@ -9940,6 +9974,7 @@
             "FE_img1",
             "FE_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "FE_1": {
                 "ID": "FE_1",
@@ -10113,6 +10148,7 @@
             "FO_img3",
             "FO_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "FO_1": {
                 "ID": "FO_1",
@@ -10247,6 +10283,7 @@
         "Foto gallery": [
             "FO_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "FO_I_1": {
                 "ID": "FO_I_1",
@@ -10343,6 +10380,7 @@
         "Eventi": {},
         "Foto preview": "FR_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "FR_1": {
                 "ID": "FR_1",
@@ -10521,6 +10559,7 @@
         "Foto gallery": [
             "GA_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "GA_1": {
                 "ID": "GA_1",
@@ -10640,6 +10679,7 @@
         "Foto gallery": [
             "GE_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "GE_I_1": {
                 "ID": "GE_I_1",
@@ -10770,6 +10810,7 @@
             "GE_II_img1",
             "GE_II_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "GE_II_1": {
                 "ID": "GE_II_1",
@@ -11329,6 +11370,7 @@
             "GI_img1",
             "GI_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "GI_1": {
                 "ID": "GI_1",
@@ -11473,6 +11515,7 @@
             "GI_I_img1",
             "GI_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "GI_I_1": {
                 "ID": "GI_I_1",
@@ -11620,7 +11663,7 @@
             },
             "B_240": {
                 "ID": "B_240",
-                "Autore": "de Divitiis, B., Folin, M. (a cura di)",
+                "Autore": "Martignon, A. (a cura di)",
                 "Anno": "2025",
                 "Titolo": "Kunstexporte aus Venedig nach der Einigung Italiens: Neue Quellen aus den Archiven in Venedig und Rom und die Kunst-und Antiquitätengalerie Guggenheim",
                 "Completamento del titolo": "",
@@ -11711,7 +11754,7 @@
             },
             "B_256": {
                 "ID": "B_256",
-                "Autore": "Martignon, A.",
+                "Autore": "Penny, N.",
                 "Anno": "2025",
                 "Titolo": "Moisè Michelangelo Guggenheim (1837-1914) in Venice: dealer, manufacturer, decorator, collector and philanthropist",
                 "Completamento del titolo": "in Davoli, S., Stammers, T. (a cura di), \"Jewish dealers and the European art market, c. 1860-1940: negotiating cultural modernity\"",
@@ -11737,7 +11780,7 @@
             },
             "B_259": {
                 "ID": "B_259",
-                "Autore": "Paruzzo, V.",
+                "Autore": "Martignon, A.",
                 "Anno": "2017",
                 "Titolo": "Michelangelo Guggenheim e le arti decorative",
                 "Completamento del titolo": "",
@@ -11750,7 +11793,7 @@
             },
             "B_260": {
                 "ID": "B_260",
-                "Autore": "Penny, N.",
+                "Autore": "Paruzzo, V.",
                 "Anno": "2023",
                 "Titolo": "Antiquari e gallerie commerciali nella Venezia asburgica",
                 "Completamento del titolo": "",
@@ -11887,7 +11930,7 @@
                 "Città, editore o rivista": "Firenze",
                 "Pagine": "",
                 "Tipologia": "fonte archivistica",
-                "Istituto": "Museo e Gallerie Mozzo Bardini",
+                "Istituto": "Museo e Gallerie Mozzi Bardini",
                 "Fondo": "Archivio Bardini",
                 "Segnatura": "Corrispondenza (Michelangelo Guggenheim)"
             },
@@ -11974,6 +12017,7 @@
         "Foto gallery": [
             "GU_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "GU_1": {
                 "ID": "GU_1",
@@ -12297,6 +12341,7 @@
         "Foto gallery": [
             "GR_II_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "GR_II_1": {
                 "ID": "GR_II_1",
@@ -12666,6 +12711,7 @@
             "GR_img1",
             "GR_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "GR_1": {
                 "ID": "GR_1",
@@ -12997,6 +13043,7 @@
         "Eventi": {},
         "Foto preview": "GU-BR_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "GU-BR_1": {
                 "ID": "GU-BR_1",
@@ -13305,6 +13352,7 @@
             "IM_img1",
             "IM_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "IM_1": {
                 "ID": "IM_1",
@@ -13525,6 +13573,7 @@
             "JA_img3",
             "JA_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "JA_6": {
                 "ID": "JA_6",
@@ -14055,6 +14104,7 @@
         "Foto gallery": [
             "JA-TA_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "JA-TA_1": {
                 "ID": "JA-TA_1",
@@ -14274,6 +14324,7 @@
             "LA_I_img2",
             "LA_I_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "LA_I_1": {
                 "ID": "LA_I_1",
@@ -14620,6 +14671,7 @@
         "Foto gallery": [
             "LA_II_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "LA_II_1": {
                 "ID": "LA_II_1",
@@ -14998,6 +15050,7 @@
             "LO_img2",
             "LO_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "LO_1": {
                 "ID": "LO_1",
@@ -15325,6 +15378,7 @@
             "LO_I_img1",
             "LO_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "LO_I_1": {
                 "ID": "LO_I_1",
@@ -15499,6 +15553,7 @@
             "ME_img3",
             "ME_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "ME_1": {
                 "ID": "ME_1",
@@ -16281,6 +16336,7 @@
         "Eventi": {},
         "Foto preview": "MO_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "MO_1": {
                 "ID": "MO_1",
@@ -16359,6 +16415,7 @@
         "Eventi": {},
         "Foto preview": "MO_I_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "MO_I_1": {
                 "ID": "MO_I_1",
@@ -16642,6 +16699,7 @@
             "NI_img1",
             "NI_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "NI_1": {
                 "ID": "NI_1",
@@ -16735,6 +16793,7 @@
         "Foto gallery": [
             "OR_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "OR_1": {
                 "ID": "OR_1",
@@ -16844,6 +16903,7 @@
         "Eventi": {},
         "Foto preview": "PA_I_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "PA_I_1": {
                 "ID": "PA_I_1",
@@ -17025,6 +17085,7 @@
         },
         "Foto preview": "PA_II_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "PA_II_1": {
                 "ID": "PA_II_1",
@@ -17193,6 +17254,7 @@
             "PA_III_img2",
             "PA_III_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "PA_III_1": {
                 "ID": "PA_III_1",
@@ -17544,6 +17606,7 @@
             "PE_img1",
             "PE_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "PE_1": {
                 "ID": "PE_1",
@@ -17741,6 +17804,7 @@
             "PI_img1",
             "PI_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "PI_NEW_1": {
                 "ID": "PI_NEW_1",
@@ -17974,6 +18038,7 @@
             "PO_I_img5",
             "PO_I_img6"
         ],
+        "Periodo": "",
         "Persone": {
             "PO_I_1": {
                 "ID": "PO_I_1",
@@ -18221,6 +18286,7 @@
         "Eventi": {},
         "Foto preview": "PO_II_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "PO_II_1": {
                 "ID": "PO_II_1",
@@ -19132,6 +19198,7 @@
             "PO_III_img2",
             "PO_III_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "PO_III_1": {
                 "ID": "PO_III_1",
@@ -19588,6 +19655,7 @@
             "PR_img1",
             "PR_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "PR_1": {
                 "ID": "PR_1",
@@ -19832,6 +19900,7 @@
             "RA_img1",
             "RA_NEW_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "RA_NEW_1": {
                 "ID": "RA_NEW_1",
@@ -20008,6 +20077,7 @@
         "Foto gallery": [
             "RI_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "RI_1": {
                 "ID": "RI_1",
@@ -20291,6 +20361,45 @@
                 "Istituto": "",
                 "Fondo": "",
                 "Segnatura": ""
+            },
+            "B_390": {
+                "ID": "B_390",
+                "Autore": "Falcomer, B.",
+                "Anno": "2023",
+                "Titolo": "Il mercato dell'arte a Venezia intorno gli anni Novanta dell'Ottocento: andamento e alcuni casi di studio",
+                "Completamento del titolo": "",
+                "Città, editore o rivista": "Tesi di Laurea Magistrale, rel. Prof. G. Zavatta, correl. Dott.ssa A. Martignon, Corso di Laurea in Storia delle arti e conservazione dei beni artistici, Università Ca' Foscari Venezia, a.a. 2022/2023 (2023)",
+                "Pagine": "",
+                "Tipologia": "tesi",
+                "Istituto": "",
+                "Fondo": "",
+                "Segnatura": ""
+            },
+            "B_391": {
+                "ID": "B_391",
+                "Autore": "Cilmi, G.",
+                "Anno": "2024",
+                "Titolo": "Une passion italienne. Les Jacquemart-André collectionneurs",
+                "Completamento del titolo": "",
+                "Città, editore o rivista": "Roma, Officina Libraria (2024)",
+                "Pagine": "",
+                "Tipologia": "monografia",
+                "Istituto": "",
+                "Fondo": "",
+                "Segnatura": ""
+            },
+            "B_392": {
+                "ID": "B_392",
+                "Autore": "Paruzzo, V.",
+                "Anno": "2025",
+                "Titolo": "Antichi maestri e moderni amatori. Mercato e collezionismo di dipinti nella Venezia austriaca (1815-1866)",
+                "Completamento del titolo": "",
+                "Città, editore o rivista": "Roma, Artemide (2025)",
+                "Pagine": "",
+                "Tipologia": "monografia",
+                "Istituto": "",
+                "Fondo": "",
+                "Segnatura": ""
             }
         },
         "Collaboratori": {},
@@ -20310,6 +20419,7 @@
             "RI_I_img1",
             "RI_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "RI_I_1": {
                 "ID": "RI_I_1",
@@ -20716,6 +20826,7 @@
             "RO_img3",
             "RO_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "RO_1": {
                 "ID": "RO_1",
@@ -20942,6 +21053,7 @@
             "RU_img2",
             "RU_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "RU_1": {
                 "ID": "RU_1",
@@ -21145,6 +21257,7 @@
             "SA_I_img1",
             "SA_I_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_I_1": {
                 "ID": "SA_I_1",
@@ -21377,6 +21490,7 @@
             "SA_II_img1",
             "SA_II_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_II_1": {
                 "ID": "SA_II_1",
@@ -21683,6 +21797,7 @@
         "Foto gallery": [
             "SA_III_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_III_1": {
                 "ID": "SA_III_1",
@@ -21999,6 +22114,7 @@
             "SA_IV_img4",
             "SA_IV_img5"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_IV_1": {
                 "ID": "SA_IV_1",
@@ -22231,6 +22347,7 @@
         "Eventi": {},
         "Foto preview": "SA_V_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "SA_V_1": {
                 "ID": "SA_V_1",
@@ -22856,6 +22973,7 @@
             "SA_VI_NEW_img1",
             "SA_VI_NEW_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_VI_NEW_1": {
                 "ID": "SA_VI_NEW_1",
@@ -23214,6 +23332,7 @@
             "SA_VII_img2",
             "SA_VII_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "SA_VII_1": {
                 "ID": "SA_VII_1",
@@ -23240,7 +23359,7 @@
                     }
                 },
                 "Professione": "antiquario",
-                "Nascita": "1964",
+                "Nascita": "",
                 "Morte": "",
                 "Nome attività": "“Salamon & C.”; “Matteo Salamon”"
             },
@@ -23466,7 +23585,7 @@
                     }
                 },
                 "Professione": "antiquario",
-                "Nascita": "1963",
+                "Nascita": "",
                 "Morte": "",
                 "Nome attività": "“Salamon & C.”; “Salamon Fine Art”"
             },
@@ -23495,7 +23614,7 @@
                     }
                 },
                 "Professione": "antiquario",
-                "Nascita": "1969",
+                "Nascita": "",
                 "Morte": "",
                 "Nome attività": ""
             }
@@ -23732,6 +23851,7 @@
         "Foto gallery": [
             "SE_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "SE_I_1": {
                 "ID": "SE_I_1",
@@ -24004,6 +24124,7 @@
             "SE_II_img2",
             "SE_II_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "SE_II_1": {
                 "ID": "SE_II_1",
@@ -24425,6 +24546,7 @@
             "SI_img1",
             "SI_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "SI_1": {
                 "ID": "SI_1",
@@ -24992,6 +25114,7 @@
         "Foto gallery": [
             "ST_NEW_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "ST_NEW_1": {
                 "ID": "ST_NEW_1",
@@ -25303,6 +25426,7 @@
             "SU_img3",
             "SU_img4"
         ],
+        "Periodo": "",
         "Persone": {
             "SU_1": {
                 "ID": "SU_1",
@@ -25738,6 +25862,7 @@
         "Foto gallery": [
             "TA_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "TA_1": {
                 "ID": "TA_1",
@@ -26090,6 +26215,7 @@
             "TO_img2",
             "TO_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "TO_1": {
                 "ID": "TO_1",
@@ -26283,6 +26409,7 @@
         "Eventi": {},
         "Foto preview": "VE_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "VE_1": {
                 "ID": "VE_1",
@@ -26549,6 +26676,7 @@
             "VE_I_img1",
             "VE_I_img2"
         ],
+        "Periodo": "dal 1890 circa al 1930",
         "Persone": {
             "VE_I_1": {
                 "ID": "VE_I_1",
@@ -26917,6 +27045,7 @@
         "Foto gallery": [
             "VI_I_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "VI_I_1": {
                 "ID": "VI_I_1",
@@ -27038,6 +27167,7 @@
         "Eventi": {},
         "Foto preview": "VI_II_preview",
         "Foto gallery": [],
+        "Periodo": "",
         "Persone": {
             "VI_II_1": {
                 "ID": "VI_II_1",
@@ -27167,6 +27297,7 @@
         "Foto gallery": [
             "VI_III_img1"
         ],
+        "Periodo": "",
         "Persone": {
             "VI_III_1": {
                 "ID": "VI_III_1",
@@ -27409,6 +27540,7 @@
             "VO_I_img2",
             "VO_I_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "VO_I_1": {
                 "ID": "VO_I_1",
@@ -27648,6 +27780,7 @@
             "VO_II_img1",
             "VO_II_img2"
         ],
+        "Periodo": "",
         "Persone": {
             "VO_II_1": {
                 "ID": "VO_II_1",
@@ -28143,6 +28276,7 @@
             "ZA_img2",
             "ZA_img3"
         ],
+        "Periodo": "",
         "Persone": {
             "ZA_1": {
                 "ID": "ZA_1",

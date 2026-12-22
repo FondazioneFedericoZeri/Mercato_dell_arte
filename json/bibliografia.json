@@ -3654,7 +3654,7 @@
     },
     "B_240": {
         "ID": "B_240",
-        "Autore": "de Divitiis, B., Folin, M. (a cura di)",
+        "Autore": "Martignon, A. (a cura di)",
         "Anno": "2025",
         "Titolo": "Kunstexporte aus Venedig nach der Einigung Italiens: Neue Quellen aus den Archiven in Venedig und Rom und die Kunst-und Antiquitätengalerie Guggenheim",
         "Completamento del titolo": "",
@@ -3862,7 +3862,7 @@
     },
     "B_256": {
         "ID": "B_256",
-        "Autore": "Martignon, A.",
+        "Autore": "Penny, N.",
         "Anno": "2025",
         "Titolo": "Moisè Michelangelo Guggenheim (1837-1914) in Venice: dealer, manufacturer, decorator, collector and philanthropist",
         "Completamento del titolo": "in Davoli, S., Stammers, T. (a cura di), \"Jewish dealers and the European art market, c. 1860-1940: negotiating cultural modernity\"",
@@ -3901,7 +3901,7 @@
     },
     "B_259": {
         "ID": "B_259",
-        "Autore": "Paruzzo, V.",
+        "Autore": "Martignon, A.",
         "Anno": "2017",
         "Titolo": "Michelangelo Guggenheim e le arti decorative",
         "Completamento del titolo": "",
@@ -3914,7 +3914,7 @@
     },
     "B_260": {
         "ID": "B_260",
-        "Autore": "Penny, N.",
+        "Autore": "Paruzzo, V.",
         "Anno": "2023",
         "Titolo": "Antiquari e gallerie commerciali nella Venezia asburgica",
         "Completamento del titolo": "",
@@ -5602,6 +5602,45 @@
         "Fondo": "",
         "Segnatura": ""
     },
+    "B_390": {
+        "ID": "B_390",
+        "Autore": "Falcomer, B.",
+        "Anno": "2023",
+        "Titolo": "Il mercato dell'arte a Venezia intorno gli anni Novanta dell'Ottocento: andamento e alcuni casi di studio",
+        "Completamento del titolo": "",
+        "Città, editore o rivista": "Tesi di Laurea Magistrale, rel. Prof. G. Zavatta, correl. Dott.ssa A. Martignon, Corso di Laurea in Storia delle arti e conservazione dei beni artistici, Università Ca' Foscari Venezia, a.a. 2022/2023 (2023)",
+        "Pagine": "",
+        "Tipologia": "tesi",
+        "Istituto": "",
+        "Fondo": "",
+        "Segnatura": ""
+    },
+    "B_391": {
+        "ID": "B_391",
+        "Autore": "Cilmi, G.",
+        "Anno": "2024",
+        "Titolo": "Une passion italienne. Les Jacquemart-André collectionneurs",
+        "Completamento del titolo": "",
+        "Città, editore o rivista": "Roma, Officina Libraria (2024)",
+        "Pagine": "",
+        "Tipologia": "monografia",
+        "Istituto": "",
+        "Fondo": "",
+        "Segnatura": ""
+    },
+    "B_392": {
+        "ID": "B_392",
+        "Autore": "Paruzzo, V.",
+        "Anno": "2025",
+        "Titolo": "Antichi maestri e moderni amatori. Mercato e collezionismo di dipinti nella Venezia austriaca (1815-1866)",
+        "Completamento del titolo": "",
+        "Città, editore o rivista": "Roma, Artemide (2025)",
+        "Pagine": "",
+        "Tipologia": "monografia",
+        "Istituto": "",
+        "Fondo": "",
+        "Segnatura": ""
+    },
     "B_400": {
         "ID": "B_400",
         "Autore": "",
@@ -5702,7 +5741,7 @@
         "Città, editore o rivista": "Firenze",
         "Pagine": "",
         "Tipologia": "fonte archivistica",
-        "Istituto": "Museo e Gallerie Mozzo Bardini",
+        "Istituto": "Museo e Gallerie Mozzi Bardini",
         "Fondo": "Archivio Bardini",
         "Segnatura": "Corrispondenza (Dino Barozzi)"
     },
@@ -5780,7 +5819,7 @@
         "Città, editore o rivista": "Firenze",
         "Pagine": "",
         "Tipologia": "fonte archivistica",
-        "Istituto": "Museo e Gallerie Mozzo Bardini",
+        "Istituto": "Museo e Gallerie Mozzi Bardini",
         "Fondo": "Archivio Bardini",
         "Segnatura": "Corrispondenza (Michelangelo Guggenheim)"
     },

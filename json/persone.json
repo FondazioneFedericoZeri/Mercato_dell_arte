@@ -6941,11 +6941,11 @@
                 "Apertura": "1930 ca.",
                 "Chiusura": "1942 ca.",
                 "Nome attività": "Dino Barozzi",
-                "Latitudine": "45.447192149490455",
-                "Longitudine": "12.319772756355631",
+                "Latitudine": "45.43250646336523",
+                "Longitudine": "12.32887199897414",
                 "geo": {
-                    "lat": 45.447192149490455,
-                    "lon": 12.319772756355631
+                    "lat": 45.43250646336523,
+                    "lon": 12.32887199897414
                 }
             },
             "IT_146": {
@@ -7357,7 +7357,7 @@
             }
         },
         "Professione": "antiquario",
-        "Nascita": "1964",
+        "Nascita": "",
         "Morte": "",
         "Nome attività": "“Salamon & C.”; “Matteo Salamon”"
     },
@@ -7583,7 +7583,7 @@
             }
         },
         "Professione": "antiquario",
-        "Nascita": "1963",
+        "Nascita": "",
         "Morte": "",
         "Nome attività": "“Salamon & C.”; “Salamon Fine Art”"
     },
@@ -7612,7 +7612,7 @@
             }
         },
         "Professione": "antiquario",
-        "Nascita": "1969",
+        "Nascita": "",
         "Morte": "",
         "Nome attività": ""
     },
