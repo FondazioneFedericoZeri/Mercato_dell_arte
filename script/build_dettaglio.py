@@ -193,6 +193,11 @@ def sottotitolo(entity):
     else:
         attivita = ""
 
+    # Colonna "Periodo" di entità.tsv, sostituisce le date calcolate dalle sedi
+    periodo = (entity.get("Periodo") or "").strip()
+    if periodo:
+        attivita = f"in attività {periodo}"
+
     return ", ".join([p for p in (testo_citta, attivita) if p])
 
 
