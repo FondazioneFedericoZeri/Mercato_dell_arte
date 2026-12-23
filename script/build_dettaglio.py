@@ -267,9 +267,9 @@ def build_html_head(page, entity):
         page.link(rel="stylesheet",
                   href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css")
         page.link(rel="stylesheet",
-                  href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.css")
+                  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css")
         page.link(rel="stylesheet",
-                  href="https://unpkg.com/leaflet.markercluster/dist/MarkerCluster.Default.css")
+                  href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css")
         # tokens.css prima del foglio di pagina, che ne usa le variabili
         page.link(rel="stylesheet", href="../../css/tokens.css")
         page.link(rel="stylesheet",
@@ -281,7 +281,7 @@ def build_html_head(page, entity):
         page.script(type="text/javascript",
                     src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js")
         page.script(type="text/javascript",
-                    src="https://unpkg.com/leaflet.markercluster/dist/leaflet.markercluster.js")
+                    src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js")
         page.script(src="../../script/menu.js", defer="")
         page.script(type="text/javascript",
                     src="../../script/galleria.js")
